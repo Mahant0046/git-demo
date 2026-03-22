@@ -3,3 +3,5 @@ Hi Bro!!
 feature 1 added
 
 feture 2 added
+git is version control software
+github is hosting service

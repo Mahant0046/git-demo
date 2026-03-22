@@ -1,9 +1,17 @@
 Hi Bro!!
 
 feature 1 added
+<<<<<<< HEAD
 
 feture 2 added
 git is version control software
 github is hosting service
 repository is like folder
 by using local repo we commit the code
+=======
+some more content added to feature1
+
+
+and some more
+
+>>>>>>> feature1
